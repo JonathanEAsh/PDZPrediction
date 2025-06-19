@@ -40,6 +40,8 @@ To replicate our results:
 ===
 TRAINING 
 
+Ensure test set graphs are built beforehand
+
 1 - Download structural database from our zenodo repository
 
 2 - If you wish to parallelize the distance calculation, split the database into separate subdirectories of 1000 files each

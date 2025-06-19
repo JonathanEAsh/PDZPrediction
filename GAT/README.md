@@ -36,6 +36,8 @@ concat_matrix.py - Combines all distance and energy data into one csv for graph 
 
 To replicate our results:
 ===
+TRAINING 
+
 1 - Download structural database from our zenodo repository
 
 2 - If you wish to parallelize the distance calculation, split the database into separate subdirectories of 1000 files each
@@ -46,4 +48,10 @@ To replicate our results:
 
 5 - "python get_esm.py" - get ESM embedding averages
 
-6 - "python make_e_graphs_knn.py" - graph creation
+6 - "mkdir -p profaff_graphs/raw profaff_graphs/processed profaff_graphs_test/raw profaff_graphs_test/processed"
+
+7 - "python make_e_graphs_knn.py" - graph creation
+
+8 - "mkdir FULL/model_out FULL/saved_models_all loss_plots"
+
+9 - "python test_hyper.py" - perform hyperparameter optimization

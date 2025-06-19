@@ -44,4 +44,6 @@ To replicate our results:
 
 4 - "python concat_matrix.py" - combine all dataframes into one
 
-5 - "python get_esm.py"
+5 - "python get_esm.py" - get ESM embedding averages
+
+6 - "python make_e_graphs_knn.py" - graph creation

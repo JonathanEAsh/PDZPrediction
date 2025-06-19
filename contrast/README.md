@@ -68,6 +68,31 @@ TRAINING
 
 1 - "mkdir -p embed/pep embed/pdz"
 
-2 - "python extract_esm_embeddings.py" - makes separate ESM embeddings for each unique PDZ and peptide in Profaff
+2 - "python extract_esm_embeddings.py" - makes separate ESM embeddings for each unique PDZ and peptide in Profaff - point it to all relevant .fa files to fully encode datasets
+
+3 - "mkdir saved_models model_out loss_plots sim_df"
+
+4 - "python test_hyper.py" - perform hyperparameter optimization 
+
+ANALYSIS
+
+5 - "mkdir classifier_results ranking_results" - directories to store model analysis output
+
+6 - "python compile_stats.py" - compiles similarity differences stored in model_out
+
+7 - "python monitor_ranking.py" - monitors parallelization of ranking computation based on raw similarities in sim_df, stores in ranking_results
+
+8 - "python compile_ranking.py" - compiles ranking accuracies stored in ranking_results
+
+9 - "python monitor_classifier.py" - monitors parallelization of classifier performance trained on raw similarities in sim_df, stores in classifier_results
+
+10 - "python compile_classifier.py" - compiles classifier results and combines them with ranking and difference data into a single dataframe
+
+DESIGN
+
+11 - "python decoder_for_model_ranking.py" - performs design as specified in paper for all samples in selected dataset, computing similarities between noised embeddings and targets
+
+12 - "python analyze_negin_generated_pdzs/peptides.py" - performs sequences alignments for binder recovery protocol on pdz and peptide design set, respectively
+
 
 

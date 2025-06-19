@@ -161,7 +161,7 @@ def calc_totale_sasa_ss(pose, interface):
 	sec=pose.secstruct()
 	return score_str[:-1], sasa_str[:-1], sec
 	#return sasa_str[:-1], sec
-df2=pd.read_csv('msa/conserved_indices_full.csv')
+#df2=pd.read_csv('msa/conserved_indices_full.csv')
 ctr=0
 names=[]
 dist=[]

@@ -33,3 +33,15 @@ run_dist_calc.sh -Used for parallelizing distance calculations
 submit_dist_calc.py - Monitors parallelization of distance calculations using run_dist_calc.sh and get_dist_and_e.py
 
 concat_matrix.py - Combines all distance and energy data into one csv for graph creation
+
+To replicate our results:
+===
+1 - Download structural database from our zenodo repository
+
+2 - If you wish to parallelize the distance calculation, split the database into separate subdirectories of 1000 files each
+
+3 - "python submit_dist_calc.py" - ensure that all paths are adjusted as necessary, but this script will loop through each subdirectory and submit 1 job per 1000 samples.
+
+4 - "python concat_matrix.py" - combine all dataframes into one
+
+5 - "python get_esm.py"

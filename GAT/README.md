@@ -34,6 +34,8 @@ submit_dist_calc.py - Monitors parallelization of distance calculations using ru
 
 concat_matrix.py - Combines all distance and energy data into one csv for graph creation
 
+compile_results.py - compile model performances
+
 To replicate our results:
 ===
 TRAINING 
@@ -55,3 +57,9 @@ TRAINING
 8 - "mkdir FULL/model_out FULL/saved_models_all loss_plots"
 
 9 - "python test_hyper.py" - perform hyperparameter optimization
+
+ANALYSIS
+
+10 - "python compile_results.py"
+
+11 - choose best model for use in gnn_probs.py and gnn_tsne.py

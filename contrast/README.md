@@ -86,13 +86,17 @@ ANALYSIS
 
 9 - "python monitor_classifier.py" - monitors parallelization of classifier performance trained on raw similarities in sim_df, stores in classifier_results
 
-10 - "python compile_classifier.py" - compiles classifier results and combines them with ranking and difference data into a single dataframe
+10 - "python compile_classifier.py" - compiles classifier results and combines them with ranking and difference data into a single dataframe to select best model
+
+11 - "python testing_methods.py" - creates negin_sims.csv using the specified model, screening test set binder peptides and validation set nonbinder peptides for cosine similarity to target PDZs
+
+12 - "python negin_sim_analysis.py" - sorts validation and test peptides by predicted similarity, assigns labels based on 50th percentile threshold for test set accuracy calculation
 
 DESIGN
 
-11 - "python decoder_for_model_ranking.py" - performs design as specified in paper for all samples in selected dataset, computing similarities between noised embeddings and targets
+13 - "python decoder_for_model_ranking.py" - performs design as specified in paper for all samples in selected dataset, computing similarities between noised embeddings and targets
 
-12 - "python analyze_negin_generated_pdzs/peptides.py" - performs sequences alignments for binder recovery protocol on pdz and peptide design set, respectively
+14 - "python analyze_negin_generated_pdzs/peptides.py" - performs sequences alignments for binder recovery protocol on pdz and peptide design set, respectively
 
 
 

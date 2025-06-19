@@ -1,2 +1,2 @@
 # PDZPrediction
-Code and Datasets for PDZ Binding Prediction Paper
+Model Development and Analysis Code for PDZ Binding Prediction Paper

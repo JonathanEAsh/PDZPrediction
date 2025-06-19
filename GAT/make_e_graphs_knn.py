@@ -332,10 +332,10 @@ for files in os.listdir('../GOLD_decoys/'):
 		# print(curr_graph)
 		cur_name = 'data_0_'+str(big_ctr)+'.pt'
 		if files in test_list:
-			#torch.save(curr_graph, 'profaff_graphs_test/raw/data_0_'+str(big_ctr)+'.pt')
+			torch.save(curr_graph, 'profaff_graphs_test/raw/data_0_'+str(big_ctr)+'.pt')
 			test_ctr+=1
 		else:
-			#torch.save(curr_graph, 'profaff_graphs/raw/data_0_'+str(big_ctr)+'.pt')
+			torch.save(curr_graph, 'profaff_graphs/raw/data_0_'+str(big_ctr)+'.pt')
 			train_ctr+=1
 	elif '_1_afd' in files:
 		# if ctr0<ctr0_cut:
@@ -357,10 +357,10 @@ for files in os.listdir('../GOLD_decoys/'):
 		# print(curr_graph)
 		cur_name = 'data_1_'+str(big_ctr)+'.pt'
 		if files in test_list:
-			#torch.save(curr_graph, 'profaff_graphs_test/raw/data_1_'+str(big_ctr)+'.pt')
+			torch.save(curr_graph, 'profaff_graphs_test/raw/data_1_'+str(big_ctr)+'.pt')
 			test_ctr+=1
 		else:
-			#torch.save(curr_graph, 'profaff_graphs/raw/data_1_'+str(big_ctr)+'.pt')
+			torch.save(curr_graph, 'profaff_graphs/raw/data_1_'+str(big_ctr)+'.pt')
 			train_ctr+=1
 	file_list.append(files)
 	name_list.append(cur_name)
